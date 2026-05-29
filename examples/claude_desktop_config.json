@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "jobber": {
+      "command": "jobber-mcp",
+      "env": {
+        "JOBBER_ACCESS_TOKEN": "your-jobber-oauth-access-token",
+        "JOBBER_API_VERSION": "2024-04-02"
+      }
+    }
+  }
+}
